@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-11-30T08:18:38.203Z",
+  "generatedAt": "2026-12-01T01:59:37.168Z",
   "session": "89th Legislature, Second Called Session",
-  "items": [],
+  "items": [
+    {
+      "title": "HB 1298 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01298I.htm",
+      "description": "Relating to first responder broadband network services used by first responders during natural disasters and other emergencies.",
+      "pubDate": "",
+      "feed": "Bills filed — House"
+    }
+  ],
   "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
   "status": "ok",
   "feedErrors": []

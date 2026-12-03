@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-02T02:23:56.245Z",
+  "generatedAt": "2026-12-03T07:14:52.694Z",
   "session": "89th Legislature, Second Called Session",
-  "items": [
-    {
-      "title": "HB 1318 Introduced",
-      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01318I.htm",
-      "description": "Relating to the eligibility of land for appraisal for ad valorem tax purposes as qualified open-space land on the basis of its use as an urban farm.",
-      "pubDate": "",
-      "feed": "Bills filed — House"
-    },
-    {
-      "title": "HB 1320 Introduced",
-      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01320I.htm",
-      "description": "Relating to the effect of a disaster on the calculation of the voter-approval tax rate for a taxing unit that is located in a large federally declared disaster area.",
-      "pubDate": "",
-      "feed": "Bills filed — House"
-    },
-    {
-      "title": "HB 1321 Introduced",
-      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01321I.htm",
-      "description": "Relating to the transfer and statutory novation of insurance policies from a transferring insurer to an assuming insurer through an insurance business transfer plan; authorizing fees.",
-      "pubDate": "",
-      "feed": "Bills filed — House"
-    }
-  ],
+  "items": [],
   "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
   "status": "ok",
   "feedErrors": []

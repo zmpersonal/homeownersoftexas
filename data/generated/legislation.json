@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-08T01:58:01.804Z",
+  "generatedAt": "2026-12-08T18:21:41.866Z",
   "session": "89th Legislature, Second Called Session",
-  "items": [],
+  "items": [
+    {
+      "title": "HB 1404 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01404I.htm",
+      "description": "Relating to the licensing of facilities providing care to children based on the immigration status of the child or the child's parent and the suspension of laws relating to the licensing of residential child-care facilities.",
+      "pubDate": "",
+      "feed": "Bills filed — House"
+    },
+    {
+      "title": "HB 1407 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01407I.htm",
+      "description": "Relating to a grant program for weather-related loss prevention measures for certain residential property.",
+      "pubDate": "",
+      "feed": "Bills filed — House"
+    }
+  ],
   "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
   "status": "ok",
   "feedErrors": []

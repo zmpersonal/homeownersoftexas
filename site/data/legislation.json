@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-09T11:17:36.034Z",
+  "generatedAt": "2026-12-10T02:58:47.107Z",
   "session": "89th Legislature, Second Called Session",
-  "items": [],
+  "items": [
+    {
+      "title": "HJR 87 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00087I.htm",
+      "description": "Proposing a constitutional amendment to authorize the legislature to provide for an exemption from ad valorem taxation of the amount of the market value of residential real property that arises from the installation in the property of certain energy efficiency-related improvements.",
+      "pubDate": "",
+      "feed": "Bills filed — House"
+    },
+    {
+      "title": "SB 495 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00495I.htm",
+      "description": "Relating to requiring certain state contractors, political subdivisions of this state, and private employers to participate in the federal electronic verification of employment authorization program, or E-verify, and authorizing the suspension or revocation of certain licenses held by private employers for certain conduct in relation to the employment of persons not lawfully present.",
+      "pubDate": "",
+      "feed": "Bills filed — Senate"
+    }
+  ],
   "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
   "status": "ok",
   "feedErrors": []

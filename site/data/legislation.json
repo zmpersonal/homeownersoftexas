@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-17T12:59:57.567Z",
+  "generatedAt": "2026-12-17T22:02:46.865Z",
   "session": "89th Legislature, Second Called Session",
-  "items": [],
+  "items": [
+    {
+      "title": "HB 1536 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01536I.htm",
+      "description": "Relating to a limitation on increases in the appraised value of certain real property other than a residence homestead for ad valorem tax purposes.",
+      "pubDate": "",
+      "feed": "Bills filed — House"
+    },
+    {
+      "title": "HJR 91 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00091I.htm",
+      "description": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property other than a residence homestead for ad valorem tax purposes.",
+      "pubDate": "",
+      "feed": "Bills filed — House"
+    },
+    {
+      "title": "SB 544 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+      "description": "Relating to the standard of proof and related procedural matters in the issuance of a family violence protective order and in a suit affecting the parent-child relationship.",
+      "pubDate": "",
+      "feed": "Bills filed — Senate"
+    }
+  ],
   "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
   "status": "ok",
   "feedErrors": []

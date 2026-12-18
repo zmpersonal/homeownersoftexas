@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-18T05:19:47.900Z",
+  "generatedAt": "2026-12-18T12:42:30.368Z",
   "session": "89th Legislature, Second Called Session",
-  "items": [
-    {
-      "title": "HB 1536 Introduced",
-      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01536I.htm",
-      "description": "Relating to a limitation on increases in the appraised value of certain real property other than a residence homestead for ad valorem tax purposes.",
-      "pubDate": "",
-      "feed": "Bills filed — House"
-    },
-    {
-      "title": "HJR 91 Introduced",
-      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00091I.htm",
-      "description": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property other than a residence homestead for ad valorem tax purposes.",
-      "pubDate": "",
-      "feed": "Bills filed — House"
-    },
-    {
-      "title": "SB 578 Introduced",
-      "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
-      "description": "Relating to prohibiting the use of electric resistance as a primary heat source in certain residential buildings.",
-      "pubDate": "",
-      "feed": "Bills filed — Senate"
-    }
-  ],
+  "items": [],
   "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
   "status": "ok",
   "feedErrors": []

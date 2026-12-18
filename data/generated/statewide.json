@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:19:46.741Z",
+  "generatedAt": "2026-12-18T12:42:26.937Z",
   "status": "ok",
   "insurance": {
     "year": 2025,
@@ -64,7 +64,7 @@
     "sourceLabel": "Texas Department of Insurance"
   },
   "complaints": {
-    "records": 296158,
+    "records": 296264,
     "datasetId": "jjc8-mxkg",
     "source": "https://data.texas.gov/d/jjc8-mxkg",
     "sourceLabel": "Texas Department of Insurance / Texas Open Data"
@@ -79,17 +79,17 @@
     {
       "source": "TDI market overview",
       "ok": true,
-      "checkedAt": "2026-12-18T05:19:46.741Z"
+      "checkedAt": "2026-12-18T12:42:26.937Z"
     },
     {
       "source": "TDI complaint dataset",
       "ok": true,
-      "checkedAt": "2026-12-18T05:19:46.741Z"
+      "checkedAt": "2026-12-18T12:42:26.937Z"
     },
     {
       "source": "TDLR license dataset",
       "ok": true,
-      "checkedAt": "2026-12-18T05:19:46.741Z"
+      "checkedAt": "2026-12-18T12:42:26.937Z"
     }
   ]
 }

@@ -1,24 +1,30 @@
 {
-  "generatedAt": "2026-12-18T21:57:47.795Z",
+  "generatedAt": "2026-12-19T05:09:13.059Z",
   "session": "89th Legislature, Second Called Session",
-  "items": [],
-  "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
-  "status": "stale",
-  "feedErrors": [
+  "items": [
     {
-      "_feedError": true,
-      "feed": "Bills filed — House",
-      "error": "fetch failed"
+      "title": "SB 596 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00596I.htm",
+      "description": "Relating to consideration of education-related income in determining eligibility of applicants for residential tenancies.",
+      "pubDate": "",
+      "feed": "Bills filed — Senate"
     },
     {
-      "_feedError": true,
-      "feed": "Bills filed — Senate",
-      "error": "fetch failed"
+      "title": "SB 609 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00609I.htm",
+      "description": "Relating to the franchise and insurance premium tax credit for the certified rehabilitation of certified historic structures located in certain counties.",
+      "pubDate": "",
+      "feed": "Bills filed — Senate"
     },
     {
-      "_feedError": true,
-      "feed": "Passed bills",
-      "error": "fetch failed"
+      "title": "SJR 20 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SJ00020I.htm",
+      "description": "Proposing a constitutional amendment providing for the creation of the Texas severance tax revenue and oil and natural gas (Texas STRONG) defense fund, dedicating the money in that fund to benefit areas of the state significantly affected by oil and gas production, and providing for the transfer of general revenue to that fund, the economic stabilization fund, and other funds used to construct roads, reduce the emission of air contaminants, regulate oil and gas development, and provide property tax relief.",
+      "pubDate": "",
+      "feed": "Bills filed — Senate"
     }
-  ]
+  ],
+  "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
+  "status": "ok",
+  "feedErrors": []
 }

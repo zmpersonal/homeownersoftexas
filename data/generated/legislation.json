@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-21T15:15:15.287Z",
+  "generatedAt": "2026-12-22T00:32:53.656Z",
   "session": "89th Legislature, Second Called Session",
-  "items": [],
+  "items": [
+    {
+      "title": "HB 1577 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01577I.htm",
+      "description": "Relating to required provision of workers' compensation insurance coverage for employees of building and construction contractors and subcontractors.",
+      "pubDate": "",
+      "feed": "Bills filed — House"
+    },
+    {
+      "title": "HB 1579 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01579I.htm",
+      "description": "Relating to the issuance of private activity bonds for qualified residential rental projects.",
+      "pubDate": "",
+      "feed": "Bills filed — House"
+    },
+    {
+      "title": "HB 1581 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01581I.htm",
+      "description": "Relating to a local option exemption from ad valorem taxation by a county or municipality of all or part of the appraised value of real property used to operate a qualifying grocery store.",
+      "pubDate": "",
+      "feed": "Bills filed — House"
+    },
+    {
+      "title": "HB 1593 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01593I.htm",
+      "description": "Relating to an exemption from sales and use taxes for certain impact-resistant roofing shingles.",
+      "pubDate": "",
+      "feed": "Bills filed — House"
+    },
+    {
+      "title": "HJR 93 Introduced",
+      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00093I.htm",
+      "description": "Proposing a constitutional amendment authorizing a local option exemption from ad valorem taxation by a county or municipality of all or part of the appraised value of real property used to operate a grocery store.",
+      "pubDate": "",
+      "feed": "Bills filed — House"
+    }
+  ],
   "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
   "status": "ok",
   "feedErrors": []

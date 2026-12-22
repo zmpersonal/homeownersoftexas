@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:58:03.652Z",
+  "generatedAt": "2026-12-22T23:04:08.500Z",
   "status": "ok",
   "insurance": {
     "year": 2025,
@@ -79,17 +79,17 @@
     {
       "source": "TDI market overview",
       "ok": true,
-      "checkedAt": "2026-12-22T13:58:03.652Z"
+      "checkedAt": "2026-12-22T23:04:08.500Z"
     },
     {
       "source": "TDI complaint dataset",
       "ok": true,
-      "checkedAt": "2026-12-22T13:58:03.652Z"
+      "checkedAt": "2026-12-22T23:04:08.500Z"
     },
     {
       "source": "TDLR license dataset",
       "ok": true,
-      "checkedAt": "2026-12-22T13:58:03.652Z"
+      "checkedAt": "2026-12-22T23:04:08.500Z"
     }
   ]
 }

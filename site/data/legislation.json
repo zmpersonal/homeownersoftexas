@@ -1,23 +1,24 @@
 {
-  "generatedAt": "2026-12-22T23:04:09.708Z",
+  "generatedAt": "2026-12-23T05:58:24.764Z",
   "session": "89th Legislature, Second Called Session",
-  "items": [
+  "items": [],
+  "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
+  "status": "stale",
+  "feedErrors": [
     {
-      "title": "HB 1613 Introduced",
-      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01613I.htm",
-      "description": "Relating to the use of a broker for the sale of real property by the Bexar County Hospital District.",
-      "pubDate": "",
-      "feed": "Bills filed — House"
+      "_feedError": true,
+      "feed": "Bills filed — House",
+      "error": "fetch failed"
     },
     {
-      "title": "HB 1618 Introduced",
-      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01618I.htm",
-      "description": "Relating to requirements for notice advertising the sale of property to enforce a self-service storage facility lien.",
-      "pubDate": "",
-      "feed": "Bills filed — House"
+      "_feedError": true,
+      "feed": "Bills filed — Senate",
+      "error": "fetch failed"
+    },
+    {
+      "_feedError": true,
+      "feed": "Passed bills",
+      "error": "fetch failed"
     }
-  ],
-  "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
-  "status": "ok",
-  "feedErrors": []
+  ]
 }

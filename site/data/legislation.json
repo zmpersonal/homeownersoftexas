@@ -1,22 +1,7 @@
 {
-  "generatedAt": "2026-12-28T22:25:39.492Z",
+  "generatedAt": "2026-12-29T07:03:13.690Z",
   "session": "89th Legislature, Second Called Session",
-  "items": [
-    {
-      "title": "HB 1626 Introduced",
-      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01626I.htm",
-      "description": "Relating to an action to remedy certain conditions affecting safety or habitability of certain residential rental property; providing a civil penalty.",
-      "pubDate": "",
-      "feed": "Bills filed — House"
-    },
-    {
-      "title": "HB 1630 Introduced",
-      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01630I.htm",
-      "description": "Relating to prohibited governmental entity contracts with contractors sponsoring nonpermanent residents for employment; authorizing a civil penalty.",
-      "pubDate": "",
-      "feed": "Bills filed — House"
-    }
-  ],
+  "items": [],
   "source": "https://capitol.texas.gov/MyTLO/RSS/RSSFeeds.aspx",
   "status": "ok",
   "feedErrors": []
